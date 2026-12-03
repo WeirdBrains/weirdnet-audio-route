@@ -1,6 +1,6 @@
 [package]
 name = "weirdnet-audio-route"
-version = "0.0.0"
+version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
 description = "Audio routing model for Weirdnet: ports with stable ids, a graph of output-to-input connections, validation (cycles, formats), permission hooks, latency along paths and records for saving and syncing."
