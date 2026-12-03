@@ -1,0 +1,28 @@
+[package]
+name = "weirdnet-audio-route"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Audio routing model for Weirdnet: ports with stable ids, a graph of output-to-input connections, validation (cycles, formats), permission hooks, latency along paths and records for saving and syncing."
+authors = ["Weird Brains LLC"]
+license = "BSD-3-Clause"
+repository = "https://github.com/WeirdBrains/weirdnet-audio-route"
+documentation = "https://docs.rs/weirdnet-audio-route"
+readme = "README.md"
+keywords = ["audio", "routing", "graph", "patchbay", "weirdnet"]
+categories = ["multimedia::audio"]
+include = ["src/**", "examples/**", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+
+[dev-dependencies]
+serde_json = "1"
