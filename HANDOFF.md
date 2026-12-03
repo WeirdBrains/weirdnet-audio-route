@@ -2,6 +2,10 @@
 
 Running log for [weirdnet-audio-route](https://github.com/WeirdBrains/weirdnet-audio-route), newest first. Shared rules: the collective `AGENTS.md` and this repo's [AGENTS.md](AGENTS.md).
 
+## 2026-12-02 - Released 0.1.0
+
+Tag v0.1.0, release commit f549dfc, published on crates.io after green CI on the first commit.
+
 ## 2026-12-02 - First version
 
 **What changed:** the whole crate: `PortInfo` and ids, `Graph` (connect with structural checks and a gate, disconnect, update and remove ports, sinks, `validate`, `order`, `latency_at`, measured delays), `Record` and `from_records`, the `Executor` trait.
